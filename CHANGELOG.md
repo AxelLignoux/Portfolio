@@ -1,3 +1,7 @@
+## 1.3.0
+FEATURE:
+* Ajout des commentaires pour chaques analyses et de la donnée order_items dans Data
+
 ## 1.2.0
 FEATURE:
 * Ajout des analyses
