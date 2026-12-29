@@ -1,3 +1,7 @@
+## 1.2.0
+FEATURE:
+* Ajout des analyses
+
 ## 1.1.0
 FEATURE:
 
